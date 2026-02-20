@@ -1,0 +1,1 @@
+"""WinSCP Suite package."""

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local configs
+config.json
+
+# WinSCP artifacts
+WinSCP/
+*.log
+temp_files/
+Files/
+Others/
+
+# Local data
+_data/
+data/
+output/

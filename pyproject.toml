@@ -1,0 +1,17 @@
+[project]
+name = "winscp-suite"
+version = "0.1.0"
+description = "WinSCP automation suite with GUI and CLI tools"
+requires-python = ">=3.10"
+
+[project.scripts]
+winscp-suite = "winscp_suite.cli:main"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.ruff.format]
+quote-style = "double"

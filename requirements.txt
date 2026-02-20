@@ -1,0 +1,3 @@
+# Core: standard library only
+# Optional (drag-and-drop support for MMR UI)
+tkinterdnd2; platform_system=="Windows"

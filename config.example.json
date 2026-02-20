@@ -1,0 +1,62 @@
+{
+  "paths": {
+    "winscp_com": "./WinSCP/WinSCP.com",
+    "process_log": "process.log",
+    "history_log": "history.log",
+    "error_log": "errors.txt",
+    "temp_dir": "temp_files"
+  },
+  "simple_download": {
+    "source": {
+      "host": "ftps.example.local",
+      "port": 993,
+      "user": "USERNAME",
+      "password": "CHANGE_ME",
+      "protocol": "explicit",
+      "remote_path": "/",
+      "file_name": "StatusRU.xlsx"
+    },
+    "destination": {
+      "local_path": "./downloads",
+      "rename_if_exists": true
+    }
+  },
+  "porttable_download": {
+    "host": "ftps.example.local",
+    "port": 993,
+    "protocol": "explicit",
+    "remote_file": "/StatusRU.xlsx",
+    "interval_sec": 30
+  },
+  "porttable_upload": {
+    "host": "ftps.example.local",
+    "port": 993,
+    "protocol": "explicit",
+    "remote_path": "/",
+    "remote_filename": "StatusRU.xlsx",
+    "interval_sec": 30
+  },
+  "mmr_transfer": {
+    "app": {
+      "name": "PortableTransfer MMR",
+      "default_interval_sec": 30
+    },
+    "source": {
+      "host": "ftps.example.local",
+      "port": 993,
+      "protocol": "explicit",
+      "remote_path": "/",
+      "folder_name": "Files",
+      "user": "USERNAME",
+      "password": "CHANGE_ME"
+    },
+    "upload": {
+      "host": "ftps.example.local",
+      "port": 993,
+      "protocol": "explicit",
+      "remote_path": "/",
+      "user": "USERNAME",
+      "password": "CHANGE_ME"
+    }
+  }
+}
